@@ -6,7 +6,7 @@ A decision-support dashboard that helps a community work out how ready it is for
 
 - **Live demo:** https://civicai-readiness-blueprint.vercel.app
 - **Hackathon submission (Devpost):** https://devpost.com/software/civicai-readiness-blueprint
-- **Portfolio case study:** https://talalkhawaja.com/projects/civicai-readiness-blueprint
+- **Author:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/)
 - **Team:** Aqeela Urooj and Talal Khawaja (Teqprotech)
 
 ## Problem
